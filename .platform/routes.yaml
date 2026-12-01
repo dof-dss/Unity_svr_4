@@ -5,14 +5,6 @@
 # original repository.Any changes here will be overwritten when the project #
 # is built.                                                                 #
 #############################################################################
-'https://www.nicswell.co.uk/':
-    type: upstream
-    upstream: 'unity_svr_4:http'
-    cache:
-        enabled: 'false'
-'https://nicswell.co.uk/':
-    type: redirect
-    to: 'https://www.nicswell.co.uk/'
 'https://www.autismreviewer-ni.org.uk.{default}/':
     type: upstream
     upstream: 'unity_svr_4:http'
@@ -21,30 +13,6 @@
 'https://autismreviewer-ni.org.uk.{default}/':
     type: redirect
     to: 'https://www.autismreviewer-ni.org.uk.{default}/'
-'https://www.proni.gov.uk/':
-    type: upstream
-    upstream: 'unity_svr_4:http'
-    cache:
-        enabled: 'false'
-'https://proni.gov.uk/':
-    type: redirect
-    to: 'https://www.proni.gov.uk/'
-'https://www.oice.org.uk/':
-    type: upstream
-    upstream: 'unity_svr_4:http'
-    cache:
-        enabled: 'false'
-'https://oice.org.uk/':
-    type: redirect
-    to: 'https://www.oice.org.uk/'
-'https://www.coimisineir.org/':
-    type: upstream
-    upstream: 'unity_svr_4:http'
-    cache:
-        enabled: 'false'
-'https://coimisineir.org/':
-    type: redirect
-    to: 'https://www.coimisineir.org/'
 'https://www.truthrecoverystrategy.com/':
     type: upstream
     upstream: 'unity_svr_4:http'
@@ -53,14 +21,6 @@
 'https://truthrecoverystrategy.com/':
     type: redirect
     to: 'https://www.truthrecoverystrategy.com/'
-'https://www.truthrecoveryredress.org/':
-    type: upstream
-    upstream: 'unity_svr_4:http'
-    cache:
-        enabled: 'false'
-'https://truthrecoveryredress.org/':
-    type: redirect
-    to: 'https://www.truthrecoveryredress.org/'
 'https://www.justtransitioncommissionni.org.uk/':
     type: upstream
     upstream: 'unity_svr_4:http'
@@ -69,14 +29,6 @@
 'https://justtransitioncommissionni.org.uk/':
     type: redirect
     to: 'https://www.justtransitioncommissionni.org.uk/'
-'https://www.truthrecoveryinquiry.org/':
-    type: upstream
-    upstream: 'unity_svr_4:http'
-    cache:
-        enabled: 'false'
-'https://truthrecoveryinquiry.org/':
-    type: redirect
-    to: 'https://www.truthrecoveryinquiry.org/'
 'https://www.{all}/':
     type: upstream
     upstream: 'unity_svr_4:http'
