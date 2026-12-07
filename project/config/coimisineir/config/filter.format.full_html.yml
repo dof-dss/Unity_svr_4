@@ -16,6 +16,7 @@ dependencies:
     - ckeditor5_allowed_html
     - editor
     - entity_embed
+    - linkit
     - media
     - noreferrer
     - origins_common
@@ -121,6 +122,14 @@ filters:
     weight: -50
     settings:
       filter_url_length: 72
+  linkit:
+    id: linkit
+    provider: linkit
+    status: true
+    weight: 0
+    settings:
+      title: true
+      media_substitution: metadata
   media_embed:
     id: media_embed
     provider: media
@@ -165,7 +174,7 @@ filters:
         title: '0'
       optionset: default
       layout: ''
-      admin_uri: '/ga/admin/config/content/formats/manage/full_html?destination=/ga/admin/config/content/formats&ajax_form=1&_wrapper_format=drupal_ajax'
+      admin_uri: '/ga/admin/config/content/formats/manage/full_html?destination=/ga/admin/config/content/formats&ajax_form=1&_wrapper_format=drupal_ajax&_wrapper_format=drupal_ajax'
       background: false
       box_caption: ''
       box_caption_custom: ''
