@@ -5,6 +5,7 @@ dependencies:
   config:
     - filter.format.basic_html
     - filter.format.basic_html_publications
+    - filter.format.full_html
     - media.type.audio
     - media.type.document
     - media.type.file
@@ -123,6 +124,7 @@ permissions:
   - 'use nics_editorial_workflow transition submit_for_review'
   - 'use text format basic_html'
   - 'use text format basic_html_publications'
+  - 'use text format full_html'
   - 'view all revisions'
   - 'view all scheduled transitions'
   - 'view any unpublished content'
