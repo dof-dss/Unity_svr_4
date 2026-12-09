@@ -22,7 +22,7 @@ sites:
         cron_spec: '10 * * * *'
         cron_cmd: 'cd web/sites/nicswell ; drush core-cron'
         database: nicswell
-        status: development
+        status: production
         default: false
     autismreviewerni:
         name: 'Autism Reviewer NI'
@@ -52,7 +52,7 @@ sites:
         cron_spec: '10 * * * *'
         cron_cmd: 'cd web/sites/proni ; drush core-cron'
         database: proni
-        status: development
+        status: production
         default: false
     oice:
         name: OICE
@@ -62,7 +62,7 @@ sites:
         cron_spec: '10 * * * *'
         cron_cmd: 'cd web/sites/oice ; drush core-cron'
         database: oice
-        status: development
+        status: production
         default: false
     coimisineir:
         name: 'Irish Language Commissioner'
@@ -72,7 +72,7 @@ sites:
         cron_spec: '10 * * * *'
         cron_cmd: 'cd web/sites/coimisineir ; drush core-cron'
         database: coimisineir
-        status: development
+        status: production
         default: false
     truthrecoverystrategy:
         name: 'Truth Recovery Strategy'
@@ -102,7 +102,7 @@ sites:
         cron_spec: '10 * * * *'
         cron_cmd: 'cd web/sites/truthrecoveryredress ; drush core-cron'
         database: truthrecoveryredress
-        status: development
+        status: production
         default: false
     justtransitioncommissionni:
         name: 'Just Transition Commission'
@@ -122,5 +122,5 @@ sites:
         cron_spec: '10 * * * *'
         cron_cmd: 'cd web/sites/truthrecoveryinquiry ; drush core-cron'
         database: truthrecoveryinquiry
-        status: development
+        status: production
         default: false
