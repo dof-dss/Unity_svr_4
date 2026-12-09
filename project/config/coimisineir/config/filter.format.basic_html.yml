@@ -128,7 +128,7 @@ filters:
   linkit:
     id: linkit
     provider: linkit
-    status: false
+    status: true
     weight: -35
     settings:
       title: true
@@ -173,7 +173,7 @@ filters:
         title: '0'
       optionset: default
       layout: ''
-      admin_uri: '/ga/admin/config/content/formats/manage/basic_html?destination=/ga/admin/config/content/formats&ajax_form=1&_wrapper_format=drupal_ajax'
+      admin_uri: '/ga/admin/config/content/formats/manage/basic_html?destination=/ga/admin/config/content/formats&ajax_form=1&_wrapper_format=drupal_ajax&_wrapper_format=drupal_ajax'
       background: false
       box_caption: ''
       box_caption_custom: ''
