@@ -25,10 +25,10 @@ display:
     display_options:
       title: Search
       fields:
-        field_published_date:
-          id: field_published_date
+        title:
+          id: title
           table: search_api_index_default_content
-          field: field_published_date
+          field: title
           relationship: none
           group_type: group
           admin_label: ''
@@ -62,7 +62,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: p
+          element_type: h3
           element_class: ''
           element_label_type: ''
           element_label_class: ''
@@ -75,10 +75,9 @@ display:
           empty_zero: false
           hide_alter_empty: true
           click_sort_column: value
-          type: datetime_default
+          type: string
           settings:
-            timezone_override: ''
-            format_type: unity_date
+            link_to_entity: true
           group_column: value
           group_columns: {  }
           group_rows: true
@@ -150,10 +149,10 @@ display:
           multi_type: separator
           multi_separator: ', '
           filter_type: xss
-        title:
-          id: title
+        field_published_date:
+          id: field_published_date
           table: search_api_index_default_content
-          field: title
+          field: field_published_date
           relationship: none
           group_type: group
           admin_label: ''
@@ -187,7 +186,7 @@ display:
             trim: false
             preserve_tags: ''
             html: false
-          element_type: h3
+          element_type: p
           element_class: ''
           element_label_type: ''
           element_label_class: ''
@@ -200,9 +199,10 @@ display:
           empty_zero: false
           hide_alter_empty: true
           click_sort_column: value
-          type: string
+          type: datetime_default
           settings:
-            link_to_entity: true
+            timezone_override: ''
+            format_type: unity_date
           group_column: value
           group_columns: {  }
           group_rows: true
