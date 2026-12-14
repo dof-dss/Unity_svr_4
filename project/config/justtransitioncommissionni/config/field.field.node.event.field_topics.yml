@@ -11,7 +11,7 @@ field_name: field_topics
 entity_type: node
 bundle: event
 label: Topics
-description: ''
+description: 'Hold CTRL + Left mouse click to select multiple options'
 required: true
 translatable: false
 default_value: {  }
