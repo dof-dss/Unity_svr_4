@@ -1,0 +1,13 @@
+uuid: 3445cf4a-1e20-4e11-b496-f5f696a77023
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: 71CSAr_LNPcgu6D6jI4INl1KATkahmeyUFBETAWya8g
+id: user.compact
+label: Compact
+description: null
+targetEntityType: user
+cache: true

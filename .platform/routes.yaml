@@ -29,6 +29,14 @@
 'https://justtransitioncommissionni.org.uk/':
     type: redirect
     to: 'https://www.justtransitioncommissionni.org.uk/'
+'https://www.policeombudsman.org/':
+    type: upstream
+    upstream: 'unity_svr_4:http'
+    cache:
+        enabled: 'false'
+'https://policeombudsman.org/':
+    type: redirect
+    to: 'https://www.policeombudsman.org/'
 'https://www.{all}/':
     type: upstream
     upstream: 'unity_svr_4:http'

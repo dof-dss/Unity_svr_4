@@ -22,6 +22,7 @@ db:
             - truthrecoveryredressdb
             - justtransitioncommissionnidb
             - truthrecoveryinquirydb
+            - policeombudsmandb
         endpoints:
             legalcommissionerni:
                 default_schema: legalcommissionernidb
@@ -71,6 +72,10 @@ db:
                 default_schema: truthrecoveryinquirydb
                 privileges:
                     truthrecoveryinquirydb: admin
+            policeombudsman:
+                default_schema: policeombudsmandb
+                privileges:
+                    policeombudsmandb: admin
 solr_9_9:
     type: 'solr:9.9'
     disk: 1024
@@ -105,6 +110,8 @@ solr_9_9:
                 conf_dir: !archive solr_configsets/justtransitioncommissionni/conf/
             truthrecoveryinquiry_index:
                 conf_dir: !archive solr_configsets/truthrecoveryinquiry/conf/
+            policeombudsman_index:
+                conf_dir: !archive solr_configsets/policeombudsman/conf/
         endpoints:
             legalcommissionerni:
                 core: legalcommissionerni_index
@@ -130,6 +137,8 @@ solr_9_9:
                 core: justtransitioncommissionni_index
             truthrecoveryinquiry:
                 core: truthrecoveryinquiry_index
+            policeombudsman:
+                core: policeombudsman_index
 redis:
     type: 'redis:8.8'
     configuration:

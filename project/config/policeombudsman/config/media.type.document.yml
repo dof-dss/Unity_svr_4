@@ -1,0 +1,15 @@
+uuid: dbd746a1-78e4-4bba-9602-ceefe2c510c1
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 2uzYug35JPT1a7GM9zl5nnhpqjWJODEtQMbnNn7PZ2E
+id: document
+label: Document
+description: 'A Document file is written information.'
+source: file
+queue_thumbnail_downloads: false
+new_revision: true
+source_configuration:
+  source_field: field_media_file
+field_map: {  }

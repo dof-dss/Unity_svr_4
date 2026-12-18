@@ -1,0 +1,13 @@
+uuid: 5253cb4f-1ff7-4e7b-8416-0cd505fa8b95
+langcode: en
+status: true
+dependencies:
+  module:
+    - taxonomy
+_core:
+  default_config_hash: '-PPKjsNQPvoIDjOuUAvlLocYD976MNjb9Zpgyz5_BWE'
+id: taxonomy_term.full
+label: 'Taxonomy term page'
+description: null
+targetEntityType: taxonomy_term
+cache: true

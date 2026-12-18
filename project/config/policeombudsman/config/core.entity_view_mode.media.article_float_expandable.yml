@@ -1,0 +1,13 @@
+uuid: bc9c5918-0584-4319-81fe-0680b55b687c
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: PmW5AU2JMjCg1OGrVFf8uob72UaRX9EIvpgot1VsVhE
+id: media.article_float_expandable
+label: 'Article float expandable'
+description: null
+targetEntityType: media
+cache: true
