@@ -1,0 +1,12 @@
+_core:
+  default_config_hash: c0EMTrD2Z0rdx8GvzuWWfnLrqDnqk62GnYF8LaWiqDc
+verbose: true
+types:
+  node:
+    '*': '*'
+types_translation_lock: {  }
+form_op_lock:
+  node:
+    mode: 0
+    values: {  }
+timeout: 1800

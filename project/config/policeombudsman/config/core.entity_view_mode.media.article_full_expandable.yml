@@ -1,0 +1,13 @@
+uuid: f4686ed1-3eeb-47b7-bb28-270fbc840ca9
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: gUAT_btUjQJnzWkUbTohNOF8oVo3TUP-P9iLP6xWob8
+id: media.article_full_expandable
+label: 'Article full expandable'
+description: null
+targetEntityType: media
+cache: true

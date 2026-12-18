@@ -1,0 +1,13 @@
+uuid: 58bc248f-d0e3-425f-82c2-40c340725089
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: y7_NBFP_3eud7oOGM1XQuGIrokEQ_1CyU3iuD6Qln5A
+id: media.landing_full
+label: 'Landing full'
+description: null
+targetEntityType: media
+cache: true

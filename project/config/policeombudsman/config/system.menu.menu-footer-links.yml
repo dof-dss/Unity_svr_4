@@ -1,0 +1,10 @@
+uuid: 5aa94d33-f098-4ae2-b82d-27422ce2f19c
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: fEy2MTb064yf1AP98hFFQ9B39FMOTPK92EIPIpB1a9s
+id: menu-footer-links
+label: 'Footer links'
+description: ''
+locked: false

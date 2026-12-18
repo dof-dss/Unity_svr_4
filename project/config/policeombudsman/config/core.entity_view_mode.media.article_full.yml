@@ -1,0 +1,13 @@
+uuid: db36a2b4-ec92-44b6-9784-74e9514d8820
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: 95EdkutKV-wywHMx7h_A8tIbRDCItQMvrwOijDMm4ps
+id: media.article_full
+label: 'Article full'
+description: null
+targetEntityType: media
+cache: true

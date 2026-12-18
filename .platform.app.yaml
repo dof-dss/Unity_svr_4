@@ -63,7 +63,7 @@ hooks:
         set -e
 
         # For each multi site - run db-updates and import config.
-        for site in legalcommissionerni nicswell autismreviewerni anotherway proni oice coimisineir truthrecoverystrategy cusubt truthrecoveryredress justtransitioncommissionni truthrecoveryinquiry
+        for site in legalcommissionerni nicswell autismreviewerni anotherway proni oice coimisineir truthrecoverystrategy cusubt truthrecoveryredress justtransitioncommissionni truthrecoveryinquiry policeombudsman
         do
           result=$(drush -l $site st | grep "Drupal bootstrap : Successful" | awk {'print $4'})
           if [ "$result" = "Successful" ]; then
@@ -112,7 +112,7 @@ hooks:
         done
 
         # For each multi site - clear cache (including Fastly cache)
-        for site in legalcommissionerni nicswell autismreviewerni anotherway proni oice coimisineir truthrecoverystrategy cusubt truthrecoveryredress justtransitioncommissionni truthrecoveryinquiry
+        for site in legalcommissionerni nicswell autismreviewerni anotherway proni oice coimisineir truthrecoverystrategy cusubt truthrecoveryredress justtransitioncommissionni truthrecoveryinquiry policeombudsman
         do
           result=$(drush -l $site st | grep "Drupal bootstrap : Successful" | awk {'print $4'})
           if [ "$result" = "Successful" ]; then
@@ -191,6 +191,8 @@ relationships:
     justtransitioncommissionni_solr: 'solr_9_9:justtransitioncommissionni'
     truthrecoveryinquiry: 'db:truthrecoveryinquiry'
     truthrecoveryinquiry_solr: 'solr_9_9:truthrecoveryinquiry'
+    policeombudsman: 'db:policeombudsman'
+    policeombudsman_solr: 'solr_9_9:policeombudsman'
 crons:
     legalcommissionerni:
         spec: '10 * * * *'
@@ -233,3 +235,6 @@ crons:
     truthrecoveryinquiry:
         spec: '10 * * * *'
         cmd: 'cd web/sites/truthrecoveryinquiry ; drush core-cron'
+    policeombudsman:
+        spec: '10 * * * *'
+        cmd: 'cd web/sites/policeombudsman ; drush core-cron'
