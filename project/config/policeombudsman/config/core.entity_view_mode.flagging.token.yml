@@ -1,0 +1,11 @@
+uuid: 23060342-a473-4712-865e-82d1ddc5d36c
+langcode: en
+status: true
+dependencies:
+  module:
+    - flag
+id: flagging.token
+label: Token
+description: null
+targetEntityType: flagging
+cache: true

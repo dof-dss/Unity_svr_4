@@ -1,0 +1,13 @@
+uuid: 40795aa4-fbf3-4b96-80e5-a9aa65eb5a23
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: XED0_QBcajoiwqjrbC9gpwP4BzffllaJ2Gg_u59Ewd4
+id: media.slide
+label: Slideshow
+description: null
+targetEntityType: media
+cache: true

@@ -124,3 +124,13 @@ sites:
         database: truthrecoveryinquiry
         status: production
         default: false
+    policeombudsman:
+        name: 'Police Ombudsman'
+        url: policeombudsman.org
+        solr: policeombudsman
+        www: true
+        cron_spec: '10 * * * *'
+        cron_cmd: 'cd web/sites/policeombudsman ; drush core-cron'
+        database: policeombudsman
+        status: development
+        default: false

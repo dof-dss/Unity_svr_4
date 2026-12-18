@@ -1,0 +1,13 @@
+uuid: ee7df052-8ca8-482d-a692-14b4e14f702a
+langcode: en
+status: true
+dependencies:
+  module:
+    - block
+_core:
+  default_config_hash: AJ4KPUipTz1VsDPfMT_D9pamgbfXUJBgvYVel4P1DHE
+id: block.token
+label: Token
+description: null
+targetEntityType: block
+cache: true

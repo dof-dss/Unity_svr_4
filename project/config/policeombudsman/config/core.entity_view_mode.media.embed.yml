@@ -1,0 +1,13 @@
+uuid: fb70fa15-b2bd-417c-b49d-e293e5294206
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: sLYzJkSFNu-BSmCzg8KgzL96uq3oi0mM45gdrExVOTU
+id: media.embed
+label: Embed
+description: null
+targetEntityType: media
+cache: true

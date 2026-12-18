@@ -1,0 +1,13 @@
+uuid: 48ed603a-e45e-4e13-a082-f2739f9f1cfb
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: 6WRwWG7tqHaz5AOyNbueQABixUrDYXRf9k2KJBRV5ZI
+id: media.landscape_float
+label: 'Landscape float'
+description: null
+targetEntityType: media
+cache: true

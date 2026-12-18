@@ -1,0 +1,13 @@
+uuid: 96acbfd4-5719-4a23-b6bc-11f731aa193d
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: 19qMNh1skJRUBIfjgvS3btWng7iBRpV7icOdUgG5huQ
+id: media.card_small
+label: 'Card small'
+description: null
+targetEntityType: media
+cache: true

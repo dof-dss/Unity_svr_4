@@ -1,0 +1,17 @@
+uuid: 84ec7b07-0a7e-4e1b-873d-4bf84a050c15
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+title: 'Update indexable active search pages'
+id: search_cron
+weight: 0
+module: search
+callback: 'search#cron'
+scheduler:
+  id: simple
+launcher:
+  id: serial
+logger:
+  id: database

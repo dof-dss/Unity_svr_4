@@ -1,0 +1,13 @@
+uuid: ea1ffbcd-660a-4103-ab61-f77a9c69d81d
+langcode: en
+status: false
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: fVFfJv_GzBRE-wpRHbfD5a3VjnhbEOXG6lvRd3uaccY
+id: node.search_index
+label: 'Search index'
+description: null
+targetEntityType: node
+cache: true
