@@ -1,0 +1,10 @@
+uuid: 0d075296-fd9c-40f0-85ce-1a7b59807443
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 7_rtzb1BUL0AAVVu1fNUavcR7DaSkSKvAvfyap_f7RM
+id: card_contact
+label: 'Card - contact'
+revision: true
+description: ''

@@ -1,0 +1,13 @@
+uuid: ca8124df-decf-4da9-ac53-1fd854540c69
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.card_contact
+_core:
+  default_config_hash: zciJoTvDjlBLEU6MA-TbtFBfJGtbfWi07Gqru173BLw
+id: block_content.card_contact
+target_entity_type_id: block_content
+target_bundle: card_contact
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,10 @@
+uuid: 2a8c52b9-2692-46f9-9a60-eb22ab069c1b
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: YsHjzgGms0cW21s7D42IbKNJLgl7K-mdIf_auEH8OCE
+id: video_and_caption
+label: 'Video and caption'
+revision: true
+description: ''

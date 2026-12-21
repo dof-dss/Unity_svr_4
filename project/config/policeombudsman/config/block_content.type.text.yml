@@ -1,0 +1,10 @@
+uuid: f4dd5bad-b9a0-497b-bc5c-3b2d4a31ebf6
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Eh9aHqn3Vg37J2NBGWLkml89nMug48CM_ByYpd8fG8Y
+id: text
+label: Text
+revision: true
+description: 'A block containing a restricted set of text formatting tools.'

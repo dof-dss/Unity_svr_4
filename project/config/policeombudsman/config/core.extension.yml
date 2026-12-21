@@ -9,6 +9,7 @@ module:
   blazy: 0
   block: 0
   block_content: 0
+  block_field: 0
   breakpoint: 0
   ckeditor5: 0
   ckeditor5_allowed_html: 0
@@ -23,6 +24,7 @@ module:
   contextual: 0
   csp: 0
   ctools: 0
+  date_facet_drilldown: 0
   datetime: 0
   datetime_range: 0
   dblog: 0
@@ -52,6 +54,9 @@ module:
   inline_form_errors: 0
   language: 0
   layout_builder: 0
+  layout_builder_modal: 0
+  layout_builder_restrictions: 0
+  layout_builder_restrictions_by_region: 0
   layout_discovery: 0
   link: 0
   link_field_autocomplete_filter: 0
@@ -94,23 +99,27 @@ module:
   redis: 0
   responsive_image: 0
   scheduled_transitions: 0
-  search: 0
   search_api: 0
   search_api_solr: 0
   simplei: 0
   structure_sync: 0
   system: 0
   taxonomy: 0
+  telephone: 0
+  telephone_plus: 0
   text: 0
   token: 0
   token_filter: 0
   toolbar: 0
   twig_tweak: 0
   ultimate_cron: 0
+  unity_breadcrumbs: 0
   unity_common: 0
   unity_eu_cookie_compliance: 0
   unity_frontpage: 0
   unity_image_styles: 0
+  unity_landing_pages: 0
+  unity_search_pages: 0
   user: 0
   views_custom_cache_tag: 0
   views_ui: 0
@@ -134,4 +143,5 @@ theme:
   claro: 0
   stable: 0
   nicsdru_unity_theme: 0
+  policeombudsman_theme: 0
 profile: nicsdru_unity_profile
