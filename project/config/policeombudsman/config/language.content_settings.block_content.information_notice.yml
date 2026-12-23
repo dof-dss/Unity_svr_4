@@ -1,0 +1,13 @@
+uuid: fff82856-cf6b-4c90-ad48-6aa64f1373d8
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.information_notice
+_core:
+  default_config_hash: LroP3f5Icx4xWovGMyZCevq-HypX06eNEYo4lLFFbhQ
+id: block_content.information_notice
+target_entity_type_id: block_content
+target_bundle: information_notice
+default_langcode: site_default
+language_alterable: false

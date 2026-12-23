@@ -1,0 +1,10 @@
+uuid: 15060f97-10f4-4c35-9a13-b4aba8458c5e
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Mg53LmhIDN-gPLXpISno-14VSJPu86DDUPc-PZDs3z8
+id: card_nested_wide
+label: 'Card nested - wide'
+revision: true
+description: 'Provides a block with nested block elements.'

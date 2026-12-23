@@ -1,0 +1,10 @@
+uuid: b5e92e8d-3e4d-44cf-95d3-22b36bfe5312
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: zNAjb33WmBBmXORLBXjPtLz4iSq78FLtanXMom-Kh3w
+id: information_notice
+label: 'Information notice'
+revision: true
+description: ''

@@ -1,0 +1,10 @@
+uuid: a130ccf1-34e3-4630-b43f-fc2122c07c38
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: WSk1p1eohJeTUwtav4mbHjVJr3HD3HixgZGaSEWqDlo
+id: card_standard
+label: 'Card - standard'
+revision: true
+description: ''

@@ -1,0 +1,10 @@
+uuid: 39340d76-5a6e-4bbb-8980-a377bdfcb4af
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: mjvmWwRLRBL0zD9dVXuj1gUfx8QAz-W5aSGFw0KTY0A
+id: accordion_menu
+label: 'Accordion menu'
+revision: true
+description: ''

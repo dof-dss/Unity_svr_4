@@ -1,0 +1,10 @@
+uuid: 5cb431ec-b8f8-467b-bb9c-bc527cf1f83d
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: v4IEZJ76rhwX9JAkZZ4I1yWX52520XGcXZ3hdT8ZnGk
+id: banner_deep
+label: 'Banner deep'
+revision: true
+description: 'Block for displaying a deep banner image on landing page layouts.  Optionally add a strap line below the banner.'

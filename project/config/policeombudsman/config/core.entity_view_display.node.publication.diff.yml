@@ -10,7 +10,6 @@ dependencies:
     - field.field.node.publication.field_photo
     - field.field.node.publication.field_publication_type
     - field.field.node.publication.field_published_date
-    - field.field.node.publication.field_summary
     - node.type.publication
   module:
     - datetime
@@ -98,13 +97,6 @@ content:
       format_type: unity_date
     third_party_settings: {  }
     weight: 0
-    region: content
-  field_summary:
-    type: text_default
-    label: hidden
-    settings: {  }
-    third_party_settings: {  }
-    weight: 1
     region: content
 hidden:
   content_moderation_control: true

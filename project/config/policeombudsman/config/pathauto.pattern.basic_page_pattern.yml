@@ -4,10 +4,7 @@ status: true
 dependencies:
   config:
     - node.type.basic_page
-    - node.type.contact
     - node.type.faq
-    - node.type.link
-    - node.type.profile
     - node.type.webform
   module:
     - node
@@ -25,10 +22,7 @@ selection_criteria:
       node: node
     bundles:
       basic_page: basic_page
-      contact: contact
       faq: faq
-      link: link
-      profile: profile
       webform: webform
     uuid: 1c138d06-12b7-4ff5-b6ad-2a28718ad244
 selection_logic: and
