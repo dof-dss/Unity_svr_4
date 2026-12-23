@@ -1,0 +1,10 @@
+uuid: 9a18db9f-3314-4c4c-8bf8-229766fa4dc4
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: uLbE2Xc_HQ8lNj5llh6ZGxw6Jwx3ObYFX7DMs__dQBI
+id: card_wide
+label: 'Card - wide'
+revision: true
+description: ''

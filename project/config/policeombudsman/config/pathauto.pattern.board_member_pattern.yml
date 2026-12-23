@@ -1,0 +1,16 @@
+uuid: df33e539-5845-487d-9a8f-d3133ff792d1
+langcode: en
+status: false
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: LZwfVv6F9IKZsU6v4f720MvChOytuo0t2-gb7VvBico
+id: board_member_pattern
+label: 'Board member pattern'
+type: 'canonical_entities:node'
+pattern: '/board-members/[node:title]'
+selection_criteria: {  }
+selection_logic: and
+weight: -5
+relationships: {  }

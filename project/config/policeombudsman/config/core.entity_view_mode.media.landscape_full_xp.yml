@@ -1,0 +1,13 @@
+uuid: db33e8f9-9002-4a7c-bf90-618c49ff68ff
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: LkLiUexgUuQmCFLrxb-zCgDDsh7886PIA3FaohIHOLc
+id: media.landscape_full_xp
+label: 'Landscape full XP'
+description: null
+targetEntityType: media
+cache: true

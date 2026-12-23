@@ -1,0 +1,13 @@
+uuid: d0fd2552-fd09-4661-b86b-4d76e01412c5
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: 47jG0sEt_pH2gOfIDt2IcoyeWIpO62TqybyoDWH8VZI
+id: media.feature_card
+label: 'Feature card'
+description: null
+targetEntityType: media
+cache: true

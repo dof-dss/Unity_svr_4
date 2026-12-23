@@ -1,0 +1,17 @@
+uuid: 6cd2e686-1f9e-4e64-8c32-971eb7c4ee37
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: QKetvDljxUf1cqLPVQPdrDyEpJvCKla3NIqv0WZiWUw
+title: 'Runs internal cleanup operations'
+id: ultimate_cron_cron
+weight: 4
+module: ultimate_cron
+callback: ultimate_cron_cron
+scheduler:
+  id: simple
+launcher:
+  id: serial
+logger:
+  id: database

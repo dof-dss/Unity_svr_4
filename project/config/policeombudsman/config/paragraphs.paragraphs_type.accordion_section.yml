@@ -1,0 +1,12 @@
+uuid: 6427a65b-0849-4468-8434-56e3556d7abb
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 2FncWW4MKx-CxU6UpW2z7t0YTWljkh7dDtBVHNnuNZs
+id: accordion_section
+label: 'Accordion section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

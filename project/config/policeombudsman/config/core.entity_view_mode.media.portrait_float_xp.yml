@@ -1,0 +1,13 @@
+uuid: 54f13a25-c3ad-4998-a949-10b4dd78b76b
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: hm4ZIMk2klpQE59_KbbSubhWKWNzhbsh6scuNFs1BUI
+id: media.portrait_float_xp
+label: 'Portrait float XP'
+description: null
+targetEntityType: media
+cache: true

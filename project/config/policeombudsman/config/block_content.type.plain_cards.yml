@@ -1,0 +1,10 @@
+uuid: a59b1e8d-b6bf-4857-b2cd-034e422da513
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 1w4AXdoSfMY8T7aSeD3dYz7zieA3Co5DVzZTwXmikuQ
+id: plain_cards
+label: 'Plain cards'
+revision: true
+description: ''

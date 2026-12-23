@@ -1,0 +1,11 @@
+uuid: 62f392b4-7437-4932-8885-0c2f0262787d
+langcode: en
+status: true
+dependencies:
+  module:
+    - entity_embed
+id: entity_embed_fake_entity.token
+label: Token
+description: null
+targetEntityType: entity_embed_fake_entity
+cache: true
