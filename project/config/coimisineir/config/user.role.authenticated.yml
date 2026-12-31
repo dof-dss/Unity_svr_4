@@ -9,6 +9,7 @@ dependencies:
     - media
     - node
     - system
+    - tour
 _core:
   default_config_hash: z-UB57Tg7OS627ItYHGrWlRMLhAT7P1VO2tDm6Wty0c
 id: authenticated
@@ -17,6 +18,7 @@ weight: 1
 is_admin: false
 permissions:
   - 'access content'
+  - 'access tour'
   - 'use text format basic_html'
   - 'view all revisions'
   - 'view media'
