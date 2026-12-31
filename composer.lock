@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "eb4fc3995bfbdd3e6cbb553d12d1c0d7",
+    "content-hash": "86d318a67cc8ee6c2573b2d5fe8af859",
     "packages": [
         {
             "name": "accessible360/accessible-slick",
@@ -8227,60 +8227,6 @@
             }
         },
         {
-            "name": "drupal/telephone",
-            "version": "1.0.1",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/telephone.git",
-                "reference": "1.0.1"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/telephone-1.0.1.zip",
-                "reference": "1.0.1",
-                "shasum": "53a17f5a0b30daec9c97f52618358c0bc7768adc"
-            },
-            "require": {
-                "drupal/core": "^11.3 || ^12"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "1.0.1",
-                    "datestamp": "1786639598",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "dave reid",
-                    "homepage": "https://www.drupal.org/user/53892"
-                },
-                {
-                    "name": "smustgrave",
-                    "homepage": "https://www.drupal.org/user/3252890"
-                }
-            ],
-            "description": "Defines a field type for telephone numbers.",
-            "homepage": "https://drupal.org/project/telephone",
-            "keywords": [
-                "Actively maintained",
-                "Site structure"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/telephone",
-                "issues": "https://drupal.org/project/issues/telephone"
-            },
-            "published-time": "2026-08-13T16:45:16+00:00"
-        },
-        {
             "name": "drupal/telephone_plus",
             "version": "2.0.2",
             "source": {
@@ -8468,6 +8414,128 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/token_filter"
             }
+        },
+        {
+            "name": "drupal/tour",
+            "version": "2.0.17",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/tour.git",
+                "reference": "2.0.17"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/tour-2.0.17.zip",
+                "reference": "2.0.17",
+                "shasum": "42c020512ee76d6d0648fc5a3eaf04bb99a06175"
+            },
+            "require": {
+                "drupal/core": "^10.3 || ^11"
+            },
+            "require-dev": {
+                "drupal/dashboard": "*",
+                "php-forge/foxy": "^0.1"
+            },
+            "suggest": {
+                "drupal/tour_core": "*",
+                "drupal/tour_core_language": "*"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "2.0.17",
+                    "datestamp": "1769735179",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Stephen Mustgrave (smustgrave)",
+                    "homepage": "https://www.drupal.org/u/smustgrave",
+                    "role": "Maintainer"
+                },
+                {
+                    "name": "smustgrave",
+                    "homepage": "https://www.drupal.org/user/3252890"
+                }
+            ],
+            "description": "The Tour module provides guided tours of the site interface via tooltips.",
+            "homepage": "https://drupal.org/project/tour",
+            "keywords": [
+                "Accessibility",
+                "Actively maintained"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/tour",
+                "issues": "https://drupal.org/project/issues/tour"
+            },
+            "published-time": "2026-01-30T01:06:14+00:00"
+        },
+        {
+            "name": "drupal/tour_extras",
+            "version": "1.0.3",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/tour_extras.git",
+                "reference": "1.0.3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/tour_extras-1.0.3.zip",
+                "reference": "1.0.3",
+                "shasum": "6061cd8e0cd83b13c2f61d9cf56df066b665bf0a"
+            },
+            "require": {
+                "drupal/core": "^10.3 || ^11"
+            },
+            "require-dev": {
+                "drupal/tour": "*"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "1.0.3",
+                    "datestamp": "1776850828",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "anybody",
+                    "homepage": "https://www.drupal.org/user/291091"
+                },
+                {
+                    "name": "grevil",
+                    "homepage": "https://www.drupal.org/user/3668491"
+                },
+                {
+                    "name": "thomas.frobieter",
+                    "homepage": "https://www.drupal.org/user/409335"
+                }
+            ],
+            "homepage": "https://classic.drupal.org/project/tour_extras",
+            "keywords": [
+                "Content display",
+                "Minimally maintained"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/tour_extras"
+            },
+            "published-time": "2026-04-22T09:39:51+00:00"
         },
         {
             "name": "drupal/twig_field_value",
